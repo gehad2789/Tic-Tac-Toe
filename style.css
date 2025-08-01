@@ -1,0 +1,97 @@
+body{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+height: 100hv;
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+
+}
+h1{
+    color: lightsalmon;
+    text-shadow: 2px 2px 1px brown;
+}
+.cont p{
+        color:red;
+
+}
+.gameCont{
+    padding: 5px;
+    background-color: hotpink;
+    display: grid;
+    grid-row: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+    gap: 5px;
+
+
+}
+
+
+.square {
+  min-width: 100px;
+  min-height: 100px;
+  background-color: #fff;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+      padding: 5px;
+
+}
+.circule{
+    border-radius: 50%;
+    border: solid 10px pink;
+    width: 90px;
+    height: 90px;
+}
+.cross{
+    height: 90px;
+    width: 90px;
+    position: relative;
+}
+.cross {
+  width: 90px;
+  height: 90px;
+  position: relative;
+}
+
+.cross::before,
+.cross::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 10px;
+  background-color: pink;
+  transform-origin: center;
+}
+
+.cross::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.cross::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.reset{
+    margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+    margin-left: 50%;
+    transform: translate(-50%,-50%);
+}
+.d-none{
+    display: none;
+}
